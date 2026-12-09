@@ -1,0 +1,12 @@
+{
+  "name": "bookease-v2-fullstack",
+  "version": "2.0.0",
+  "description": "BookEase - Smart Event Booking Platform (MERN Upgrade)",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "seed": "cd server && npm run seed",
+    "test": "node server/test-auth-unit.js && node server/test-events-unit.js && node server/test-booking-unit.js && node server/test-recommender-unit.js && node server/test-plans-unit.js",
+    "build:client": "cd client && npm run build"
+  }
+}
