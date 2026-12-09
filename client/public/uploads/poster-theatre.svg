@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="100%" height="100%">
+  <defs>
+    <!-- Rich Velvet Curtain Gradients -->
+    <linearGradient id="velvetLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#160B29"/>
+      <stop offset="35%" stop-color="#7A0035"/>
+      <stop offset="70%" stop-color="#FF1381"/>
+      <stop offset="100%" stop-color="#4A0520"/>
+    </linearGradient>
+    <linearGradient id="velvetRight" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#160B29"/>
+      <stop offset="35%" stop-color="#7A0035"/>
+      <stop offset="70%" stop-color="#FF1381"/>
+      <stop offset="100%" stop-color="#4A0520"/>
+    </linearGradient>
+    <linearGradient id="goldArch" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="40%" stop-color="#FFB800"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <radialGradient id="stageGlow" cx="50%" cy="65%" r="60%">
+      <stop offset="0%" stop-color="#FFFDF5" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#FFB800" stop-opacity="0.5"/>
+      <stop offset="75%" stop-color="#2D114D" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#160B29" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="theatreHalftone" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.4" fill="#FFB800" opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <!-- Dark Deep-Plum Stage Canvas -->
+  <rect width="600" height="900" fill="#160B29"/>
+  <!-- Stage Warm Spotlight Pool -->
+  <rect width="600" height="900" fill="url(#stageGlow)"/>
+  <rect width="600" height="900" fill="url(#theatreHalftone)"/>
+
+  <!-- Ornate Golden Proscenium Arch Background Architecture -->
+  <g fill="none" stroke="url(#goldArch)" stroke-width="4">
+    <!-- Outer Grand Arch -->
+    <path d="M60,900 L60,340 C60,180 180,80 300,80 C420,80 540,180 540,340 L540,900"/>
+    <!-- Inner Arch Inscription Line -->
+    <path d="M80,900 L80,350 C80,200 190,110 300,110 C410,110 520,200 520,350 L520,900" stroke-width="2" stroke-dasharray="8,6"/>
+  </g>
+
+  <!-- Draped Velvet Stage Curtains with Swags & Tassels -->
+  <!-- Left Side Swag -->
+  <path d="M0,0 L320,0 C260,140 180,240 60,360 L0,360 Z" fill="url(#velvetLeft)"/>
+  <path d="M0,0 L180,0 C140,240 80,480 0,600 Z" fill="url(#velvetLeft)" opacity="0.95"/>
+  <!-- Left Valance Swag Fold Shadow -->
+  <path d="M0,80 C120,80 220,160 260,240 C210,230 140,200 0,160 Z" fill="#160B29" opacity="0.5"/>
+
+  <!-- Right Side Swag -->
+  <path d="M600,0 L280,0 C340,140 420,240 540,360 L600,360 Z" fill="url(#velvetRight)"/>
+  <path d="M600,0 L420,0 C460,240 520,480 600,600 Z" fill="url(#velvetRight)" opacity="0.95"/>
+  <!-- Right Valance Swag Fold Shadow -->
+  <path d="M600,80 C480,80 380,160 340,240 C390,230 460,200 600,160 Z" fill="#160B29" opacity="0.5"/>
+
+  <!-- Top Pelmet / Valance Fringe & Tassels -->
+  <g fill="url(#goldArch)">
+    <path d="M0,0 L600,0 L600,45 C540,70 480,30 420,60 C360,30 300,70 240,30 C180,60 120,30 60,70 L0,45 Z"/>
+    <!-- Gold Tassels Hanging Down -->
+    <circle cx="60" cy="74" r="5"/>
+    <circle cx="150" cy="54" r="5"/>
+    <circle cx="240" cy="74" r="5"/>
+    <circle cx="300" cy="76" r="6"/>
+    <circle cx="360" cy="74" r="5"/>
+    <circle cx="450" cy="54" r="5"/>
+    <circle cx="540" cy="74" r="5"/>
+  </g>
+
+  <!-- Ornate Golden Crest / Lyre at Arch Keystones -->
+  <g transform="translate(300, 115)">
+    <rect x="-80" y="-18" width="160" height="36" rx="18" fill="#160B29" stroke="url(#goldArch)" stroke-width="3"/>
+    <text x="0" y="5" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="11" fill="#FFB800" text-anchor="middle" letter-spacing="2.5">
+      ★ ROYAL THEATRE ★
+    </text>
+  </g>
+
+  <!-- Dramatic Editorial Broadway Title Block -->
+  <g transform="translate(300, 240)">
+    <text x="0" y="0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="20" fill="#FFB800" text-anchor="middle" letter-spacing="5">
+      THE GRAND MUSICAL PRODUCTION
+    </text>
+    <text x="0" y="52" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="60" fill="#FFFDF5" text-anchor="middle" letter-spacing="0">
+      ECHOES OF
+    </text>
+    <text x="0" y="112" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="64" fill="#FF1381" text-anchor="middle" letter-spacing="1">
+      BROADWAY
+    </text>
+  </g>
+
+  <!-- Center Stage Illustrated Drama Masks (Comedy & Tragedy) with Chandeliers -->
+  <g transform="translate(300, 490)">
+    <!-- Stage Floor Horizon -->
+    <ellipse cx="0" cy="180" rx="220" ry="40" fill="#240D3B" stroke="url(#goldArch)" stroke-width="2"/>
+    
+    <!-- Stage Footlights Glow -->
+    <g fill="#FFB800" opacity="0.8">
+      <circle cx="-160" cy="190" r="8"/>
+      <circle cx="-100" cy="205" r="9"/>
+      <circle cx="-40" cy="214" r="10"/>
+      <circle cx="40" cy="214" r="10"/>
+      <circle cx="100" cy="205" r="9"/>
+      <circle cx="160" cy="190" r="8"/>
+    </g>
+
+    <!-- Hanging Crystal Chandelier -->
+    <g transform="translate(0, -90)" stroke="url(#goldArch)" stroke-width="1.8" fill="none">
+      <line x1="0" y1="-80" x2="0" y2="0"/>
+      <path d="M-60,30 C-40,60 40,60 60,30"/>
+      <path d="M-90,0 C-60,40 60,40 90,0"/>
+      <circle cx="0" cy="15" r="6" fill="#FFB800"/>
+      <circle cx="-60" cy="30" r="5" fill="#FFFDF5"/>
+      <circle cx="60" cy="30" r="5" fill="#FFFDF5"/>
+      <circle cx="-90" cy="0" r="5" fill="#FFFDF5"/>
+      <circle cx="90" cy="0" r="5" fill="#FFFDF5"/>
+      <line x1="0" y1="15" x2="0" y2="45"/>
+      <circle cx="0" cy="48" r="7" fill="#FFB800"/>
+    </g>
+
+    <!-- Comedy Mask (Left) -->
+    <g transform="translate(-55, 60) rotate(-10)">
+      <path d="M-40,-50 C-50,-20 -50,40 -20,60 C-5,70 20,70 35,60 C65,40 65,-20 55,-50 C40,-65 -25,-65 -40,-50 Z" fill="#FFFDF5" stroke="#160B29" stroke-width="3"/>
+      <!-- Smiling Eyes -->
+      <path d="M-24,-20 Q-15,-32 -6,-20" stroke="#160B29" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M6,-20 Q15,-32 24,-20" stroke="#160B29" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <!-- Smiling Crescent Mouth -->
+      <path d="M-22,15 Q0,48 22,15 Z" fill="#FF1381" stroke="#160B29" stroke-width="2"/>
+    </g>
+
+    <!-- Tragedy Mask (Right) -->
+    <g transform="translate(65, 80) rotate(10)">
+      <path d="M-40,-50 C-50,-20 -50,40 -20,60 C-5,70 20,70 35,60 C65,40 65,-20 55,-50 C40,-65 -25,-65 -40,-50 Z" fill="#FAF4E6" stroke="#160B29" stroke-width="3"/>
+      <!-- Frowning Angled Eyes -->
+      <path d="M-24,-18 Q-15,-8 -6,-18" stroke="#160B29" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <path d="M6,-18 Q15,-8 24,-18" stroke="#160B29" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <!-- Downturned Mouth -->
+      <path d="M-20,32 Q0,10 20,32" stroke="#160B29" stroke-width="4" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+
+  <!-- Bottom Detailed Information Ticket Block -->
+  <g transform="translate(300, 810)">
+    <rect x="-240" y="-30" width="480" height="66" rx="8" fill="#FFFDF5" stroke="#160B29" stroke-width="3"/>
+    <text x="0" y="-6" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="16" fill="#160B29" text-anchor="middle" letter-spacing="1">
+      ROYAL THEATRE · BENGALURU · DEC 15
+    </text>
+    <text x="0" y="18" font-family="'Inter', sans-serif" font-weight="600" font-size="12" fill="#7A0035" text-anchor="middle" letter-spacing="1.5">
+      LIVE 40-PIECE ORCHESTRA · 2.5 HOURS SHOW · PASSES FROM ₹1,600
+    </text>
+  </g>
+
+  <!-- Perimeter Ornate Border Frame -->
+  <rect x="16" y="16" width="568" height="868" fill="none" stroke="url(#goldArch)" stroke-width="3"/>
+  <rect x="22" y="22" width="556" height="856" fill="none" stroke="#FF1381" stroke-width="1.5" opacity="0.6"/>
+</svg>

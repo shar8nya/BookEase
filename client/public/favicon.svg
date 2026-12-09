@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Deep Plum Shadow for Contrast on Light Chrome -->
+  <path d="M 16 8 L 48 8 A 8 8 0 0 1 56 16 L 56 25 A 7 7 0 0 0 56 39 L 56 48 A 8 8 0 0 1 48 56 L 16 56 A 8 8 0 0 1 8 48 L 8 39 A 7 7 0 0 0 8 25 L 8 16 A 8 8 0 0 1 16 8 Z"
+        fill="#160B29" transform="translate(2, 2)"/>
+
+  <!-- Main Ticket Stub in Rani Pink with Deep Plum Border -->
+  <path d="M 16 8 L 48 8 A 8 8 0 0 1 56 16 L 56 25 A 7 7 0 0 0 56 39 L 56 48 A 8 8 0 0 1 48 56 L 16 56 A 8 8 0 0 1 8 48 L 8 39 A 7 7 0 0 0 8 25 L 8 16 A 8 8 0 0 1 16 8 Z"
+        fill="#FF1381" stroke="#160B29" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Bold Geometric Monogram 'B' in Warm Cream White -->
+  <path d="M 21 16 L 36 16 C 42.5 16 46 19.5 46 24 C 46 27.5 43.5 30.5 39 31.5 C 44.5 32.5 47 36 47 40.5 C 47 45.5 43 48 36 48 L 21 48 Z
+           M 28 22.5 L 28 29 L 34.5 29 C 37.5 29 39.5 27.8 39.5 25.8 C 39.5 23.8 37.5 22.5 34.5 22.5 Z
+           M 28 35 L 28 42 L 35 42 C 38.5 42 40.5 40.6 40.5 38.5 C 40.5 36.4 38.5 35 35 35 Z"
+        fill="#FFFDF5" fill-rule="evenodd" stroke="#160B29" stroke-width="1.2"/>
+
+  <!-- Subtle Marigold Ticket Sparkle in Top Corner -->
+  <path d="M 47 11 L 48.5 14.5 L 52 16 L 48.5 17.5 L 47 21 L 45.5 17.5 L 42 16 L 45.5 14.5 Z"
+        fill="#FFB800" stroke="#160B29" stroke-width="0.8"/>
+</svg>

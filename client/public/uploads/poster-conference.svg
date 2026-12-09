@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" width="100%" height="100%">
+  <defs>
+    <!-- Modern Tech Isometric Grid Pattern -->
+    <pattern id="techGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#160B29" stroke-width="0.7" opacity="0.12"/>
+    </pattern>
+    <linearGradient id="techSky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#160B29"/>
+      <stop offset="60%" stop-color="#1B2A4A"/>
+      <stop offset="100%" stop-color="#0F4C5C"/>
+    </linearGradient>
+    <linearGradient id="monolithFace1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#05D672"/>
+      <stop offset="100%" stop-color="#0F4C5C"/>
+    </linearGradient>
+    <linearGradient id="monolithFace2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFB800"/>
+      <stop offset="100%" stop-color="#FF4D15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Clean Off-White Background Base -->
+  <rect width="600" height="900" fill="#FFFDF5"/>
+  <rect width="600" height="900" fill="url(#techGrid)"/>
+
+  <!-- Bold Modern Editorial Diagonal Block -->
+  <polygon points="0,0 600,0 600,420 0,560" fill="url(#techSky)"/>
+
+  <!-- Top Tech Badge Kicker -->
+  <g transform="translate(60, 50)">
+    <rect x="0" y="0" width="240" height="32" rx="4" fill="#05D672"/>
+    <text x="120" y="21" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="12" fill="#160B29" text-anchor="middle" letter-spacing="2">
+      ⚡ TECH SUMMIT · PUNE 2026
+    </text>
+  </g>
+
+  <!-- Title Typography: Bold Contemporary Sans-Serif -->
+  <text x="60" y="145" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="58" fill="#FFFDF5" letter-spacing="-1">
+    FUTURETECH
+  </text>
+  <text x="60" y="215" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="58" fill="#FFB800" letter-spacing="-1">
+    SUMMIT
+  </text>
+  <text x="60" y="265" font-family="'Inter', sans-serif" font-weight="700" font-size="16" fill="#05D672" letter-spacing="4">
+    ARCHITECTURES · CLOUD · DISTRIBUTED SYSTEMS
+  </text>
+
+  <!-- Isometric Monolithic Tech Geometric Centerpiece -->
+  <g transform="translate(300, 510)">
+    <!-- Central Tower (Isometric Cube Columns) -->
+    <!-- Front Left Face -->
+    <polygon points="0,-140 -120,-70 -120,90 0,20" fill="url(#monolithFace1)" stroke="#160B29" stroke-width="3"/>
+    <!-- Front Right Face -->
+    <polygon points="0,-140 120,-70 120,90 0,20" fill="#160B29" stroke="#160B29" stroke-width="3"/>
+    <!-- Top Face -->
+    <polygon points="0,-140 -120,-70 0,0 120,-70" fill="#FFFDF5" stroke="#160B29" stroke-width="3"/>
+
+    <!-- Left Smaller Stepping Monolith -->
+    <polygon points="-160,-20 -220,15 -220,130 -160,95" fill="#FF4D15" stroke="#160B29" stroke-width="2.5"/>
+    <polygon points="-160,-20 -100,15 -100,95 -160,95" fill="#160B29" stroke="#160B29" stroke-width="2.5"/>
+    <polygon points="-160,-20 -220,15 -160,50 -100,15" fill="#FFB800" stroke="#160B29" stroke-width="2.5"/>
+
+    <!-- Right Stepping Monolith -->
+    <polygon points="160,-50 100,-15 100,110 160,75" fill="#05D672" stroke="#160B29" stroke-width="2.5"/>
+    <polygon points="160,-50 220,-15 220,110 160,75" fill="#160B29" stroke="#160B29" stroke-width="2.5"/>
+    <polygon points="160,-50 100,-15 160,20 220,-15" fill="#FFFDF5" stroke="#160B29" stroke-width="2.5"/>
+
+    <!-- Circuit Trace Lines with Solder Node Rings -->
+    <g stroke="#05D672" stroke-width="2.5" fill="none">
+      <polyline points="-120,90 -160,115 -200,115 -240,140"/>
+      <circle cx="-240" cy="140" r="5" fill="#FFB800" stroke="#160B29" stroke-width="2"/>
+
+      <polyline points="0,20 0,80 40,105 100,105 140,130"/>
+      <circle cx="140" cy="130" r="5" fill="#FF1381" stroke="#160B29" stroke-width="2"/>
+
+      <polyline points="120,90 180,125 220,125"/>
+      <circle cx="220" cy="125" r="5" fill="#05D672" stroke="#160B29" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Editorial Indian Design Influence: Geometric Jali Matrix Nodes -->
+  <g transform="translate(60, 680)">
+    <rect x="0" y="0" width="140" height="50" rx="6" fill="#160B29"/>
+    <text x="70" y="24" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="12" fill="#05D672" text-anchor="middle" letter-spacing="1">
+      TRACK 01: SYSTEMS
+    </text>
+    <text x="70" y="40" font-family="'Inter', sans-serif" font-weight="600" font-size="10" fill="#FFFDF5" text-anchor="middle">
+      KAFKA · RUST · WASM
+    </text>
+  </g>
+
+  <g transform="translate(230, 680)">
+    <rect x="0" y="0" width="140" height="50" rx="6" fill="#160B29"/>
+    <text x="70" y="24" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="12" fill="#FFB800" text-anchor="middle" letter-spacing="1">
+      TRACK 02: SCALE
+    </text>
+    <text x="70" y="40" font-family="'Inter', sans-serif" font-weight="600" font-size="10" fill="#FFFDF5" text-anchor="middle">
+      DISTRIBUTED DBs
+    </text>
+  </g>
+
+  <g transform="translate(400, 680)">
+    <rect x="0" y="0" width="140" height="50" rx="6" fill="#160B29"/>
+    <text x="70" y="24" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="12" fill="#FF1381" text-anchor="middle" letter-spacing="1">
+      TRACK 03: CLOUD
+    </text>
+    <text x="70" y="40" font-family="'Inter', sans-serif" font-weight="600" font-size="10" fill="#FFFDF5" text-anchor="middle">
+      EDGE &amp; SERVERS
+    </text>
+  </g>
+
+  <!-- Bottom Details Ticket Bar -->
+  <g transform="translate(60, 790)">
+    <rect x="0" y="0" width="480" height="68" rx="8" fill="#FAF4E6" stroke="#160B29" stroke-width="3"/>
+    <text x="240" y="28" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="16" fill="#160B29" text-anchor="middle" letter-spacing="1">
+      TECH CONVENTION CENTRE · PUNE · DEC 05
+    </text>
+    <text x="240" y="50" font-family="'Inter', sans-serif" font-weight="600" font-size="12" fill="#564B6A" text-anchor="middle" letter-spacing="1.5">
+      3 STAGES · 24 TALKS · PASSES FROM ₹1,200 · WORKSHOPS INCLUDED
+    </text>
+  </g>
+
+  <!-- Perimeter Frame -->
+  <rect x="16" y="16" width="568" height="868" fill="none" stroke="#160B29" stroke-width="4"/>
+</svg>

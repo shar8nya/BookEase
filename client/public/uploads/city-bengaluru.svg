@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <!-- Bengaluru Twilight Indigo & Garden City Green -->
+    <linearGradient id="blrSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#160B29"/>
+      <stop offset="40%" stop-color="#1E284A"/>
+      <stop offset="75%" stop-color="#0F4C5C"/>
+      <stop offset="100%" stop-color="#05D672"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="400" fill="url(#blrSky)"/>
+
+  <!-- Moon / Twilight Glow -->
+  <circle cx="480" cy="110" r="40" fill="#FFFDF5" opacity="0.9"/>
+  <circle cx="495" cy="105" r="35" fill="#1E284A"/>
+
+  <!-- High-Tech Glass Tower Silhouettes (Left & Right Background) -->
+  <g fill="#160B29" opacity="0.8">
+    <rect x="30" y="140" width="45" height="150"/>
+    <rect x="85" y="110" width="40" height="180"/>
+    <rect x="135" y="160" width="35" height="130"/>
+    <rect x="440" y="150" width="35" height="140"/>
+    <rect x="485" y="125" width="40" height="165"/>
+    <rect x="535" y="160" width="40" height="130"/>
+  </g>
+
+  <!-- Central Monument: Vidhana Soudha Architecture -->
+  <g transform="translate(300, 275)">
+    <!-- Base Granite Steps -->
+    <rect x="-160" y="-10" width="320" height="20" rx="2" fill="#160B29"/>
+    <!-- Main Columned Portico Façade -->
+    <rect x="-140" y="-85" width="280" height="75" fill="#160B29"/>
+
+    <!-- Classical Stone Columns Across the Front -->
+    <g fill="#05D672">
+      <rect x="-120" y="-75" width="10" height="65" rx="2"/>
+      <rect x="-95" y="-75" width="10" height="65" rx="2"/>
+      <rect x="-70" y="-75" width="10" height="65" rx="2"/>
+      <rect x="-45" y="-75" width="10" height="65" rx="2"/>
+      <rect x="35" y="-75" width="10" height="65" rx="2"/>
+      <rect x="60" y="-75" width="10" height="65" rx="2"/>
+      <rect x="85" y="-75" width="10" height="65" rx="2"/>
+      <rect x="110" y="-75" width="10" height="65" rx="2"/>
+    </g>
+
+    <!-- Central Grand Entrance Arch -->
+    <path d="M-25,0 L-25,-55 C-25,-75 25,-75 25,-55 L25,0 Z" fill="#FFB800"/>
+    <path d="M-18,0 L-18,-52 C-18,-68 18,-68 18,-52 L18,0 Z" fill="#160B29"/>
+
+    <!-- Monumental Central Dravidian Dome (Vidhana Soudha Crown) -->
+    <ellipse cx="0" cy="-115" rx="48" ry="36" fill="#160B29"/>
+    <ellipse cx="0" cy="-115" rx="40" ry="28" fill="#FFB800" opacity="0.9"/>
+    <ellipse cx="0" cy="-115" rx="30" ry="20" fill="#160B29"/>
+    <!-- Ashoka Lion Pillar Capital Finial on Dome -->
+    <rect x="-6" y="-160" width="12" height="20" fill="#FFFDF5"/>
+    <circle cx="0" cy="-166" r="8" fill="#FFB800"/>
+
+    <!-- Left & Right Subsidiary Corner Domes -->
+    <ellipse cx="-130" cy="-95" rx="18" ry="14" fill="#160B29"/>
+    <line x1="-130" y1="-115" x2="-130" y2="-95" stroke="#FFB800" stroke-width="2"/>
+    <ellipse cx="130" cy="-95" rx="18" ry="14" fill="#160B29"/>
+    <line x1="130" y1="-115" x2="130" y2="-95" stroke="#FFB800" stroke-width="2"/>
+  </g>
+
+  <!-- Cubbon Park Lush Canopy / Garden City Greenery Ground -->
+  <g fill="#082613">
+    <!-- Tree Canopies in Foreground -->
+    <ellipse cx="60" cy="310" rx="70" ry="30"/>
+    <ellipse cx="140" cy="305" rx="60" ry="28"/>
+    <ellipse cx="460" cy="305" rx="60" ry="28"/>
+    <ellipse cx="540" cy="310" rx="70" ry="30"/>
+  </g>
+  <rect x="0" y="310" width="600" height="90" fill="#160B29"/>
+
+  <!-- City Title Stamp -->
+  <g transform="translate(35, 360)">
+    <rect x="-10" y="-24" width="165" height="34" rx="4" fill="#05D672"/>
+    <text x="72" y="0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="20" fill="#160B29" text-anchor="middle" letter-spacing="1">
+      BENGALURU
+    </text>
+  </g>
+  <text x="210" y="360" font-family="'Inter', sans-serif" font-weight="600" font-size="12" fill="#05D672" letter-spacing="1">
+    GARDEN CITY · INDIE GIGS &amp; ROOFTOPS
+  </text>
+
+  <!-- Border -->
+  <rect x="8" y="8" width="584" height="384" fill="none" stroke="#FFFDF5" stroke-width="2" opacity="0.4"/>
+</svg>

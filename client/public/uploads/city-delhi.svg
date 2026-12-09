@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <!-- Delhi Royal Sunset Twilight -->
+    <linearGradient id="dlSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#160B29"/>
+      <stop offset="45%" stop-color="#5C0D2E"/>
+      <stop offset="75%" stop-color="#FF4D15"/>
+      <stop offset="100%" stop-color="#FFB800"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="400" fill="url(#dlSky)"/>
+
+  <!-- Distant Golden Sun Glow -->
+  <circle cx="300" cy="240" r="70" fill="#FFFDF5" opacity="0.85"/>
+  <circle cx="300" cy="240" r="100" fill="#FFB800" opacity="0.35"/>
+
+  <!-- Historic Mughal Red Fort Silhouette Domes on Left and Right -->
+  <g fill="#160B29">
+    <!-- Left Domes & Bastions -->
+    <rect x="20" y="210" width="140" height="90"/>
+    <ellipse cx="60" cy="205" rx="22" ry="18"/>
+    <ellipse cx="120" cy="205" rx="18" ry="14"/>
+    <polygon points="56,187 64,187 60,170"/>
+    <!-- Right Domes & Bastions -->
+    <rect x="440" y="210" width="140" height="90"/>
+    <ellipse cx="480" cy="205" rx="18" ry="14"/>
+    <ellipse cx="540" cy="205" rx="22" ry="18"/>
+    <polygon points="536,187 544,187 540,170"/>
+  </g>
+
+  <!-- Central Monument: India Gate Memorial Arch -->
+  <g transform="translate(300, 275)">
+    <!-- Base Plinth -->
+    <rect x="-105" y="-12" width="210" height="24" rx="2" fill="#160B29"/>
+    <!-- Main Arch Structure -->
+    <rect x="-90" y="-135" width="180" height="123" fill="#160B29"/>
+    
+    <!-- Central Grand Triumphal Archway Opening -->
+    <path d="M-42,0 L-42,-75 C-42,-110 42,-110 42,-75 L42,0 Z" fill="#FFB800" opacity="0.9"/>
+    <path d="M-36,0 L-36,-72 C-36,-102 36,-102 36,-72 L36,0 Z" fill="#FF4D15" opacity="0.9"/>
+    <path d="M-28,0 L-28,-68 C-28,-90 28,-90 28,-68 L28,0 Z" fill="#160B29"/>
+
+    <!-- Arch Top Cornice & Inscription Attic -->
+    <rect x="-95" y="-148" width="190" height="15" rx="2" fill="#FFB800"/>
+    <rect x="-80" y="-165" width="160" height="18" fill="#160B29"/>
+    <rect x="-60" y="-175" width="120" height="12" fill="#FF4D15"/>
+    <!-- Top Dome Bowl (Amar Jawan Jyoti Cupola Canopy) -->
+    <ellipse cx="0" cy="-176" rx="20" ry="6" fill="#FFB800"/>
+
+    <!-- Amar Jawan Jyoti Eternal Flame Glow under Arch -->
+    <ellipse cx="0" cy="-10" rx="10" ry="14" fill="#FFFDF5"/>
+    <ellipse cx="0" cy="-10" rx="6" ry="10" fill="#FFB800"/>
+  </g>
+
+  <!-- Rajpath / Kartavya Path Forecourt Ground -->
+  <rect x="0" y="285" width="600" height="115" fill="#160B29"/>
+  <!-- Decorative Water Channels Reflections -->
+  <rect x="180" y="305" width="240" height="16" rx="8" fill="#5C0D2E"/>
+  <ellipse cx="300" cy="313" rx="80" ry="4" fill="#FFB800" opacity="0.8"/>
+
+  <!-- City Title Stamp -->
+  <g transform="translate(35, 360)">
+    <rect x="-10" y="-24" width="125" height="34" rx="4" fill="#FF4D15"/>
+    <text x="52" y="0" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="20" fill="#FFFDF5" text-anchor="middle" letter-spacing="1">
+      DELHI
+    </text>
+  </g>
+  <text x="175" y="360" font-family="'Inter', sans-serif" font-weight="600" font-size="12" fill="#FFB800" letter-spacing="1">
+    DILWALON KI DILLI · CAPITAL CULTURE
+  </text>
+
+  <!-- Border -->
+  <rect x="8" y="8" width="584" height="384" fill="none" stroke="#FFFDF5" stroke-width="2" opacity="0.4"/>
+</svg>

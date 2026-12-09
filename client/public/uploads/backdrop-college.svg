@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <pattern id="collegeBdDot" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.8" fill="#160B29" opacity="0.1"/>
+    </pattern>
+    <filter id="bdStickerShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="3" dy="3" stdDeviation="0" flood-color="#160B29"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="675" fill="#FAF4E6"/>
+  <rect width="1200" height="675" fill="url(#collegeBdDot)"/>
+
+  <!-- Tilted Large Scrapbook Paper Backgrounds -->
+  <polygon points="60,40 1140,20 1110,480 30,520" fill="#FF1381" stroke="#160B29" stroke-width="4"/>
+  <polygon points="80,70 1120,50 1080,440 60,470" fill="#FFB800" stroke="#160B29" stroke-width="3"/>
+
+  <!-- Washi Tape Strips -->
+  <polygon points="100,20 220,10 215,45 95,55" fill="#05D672" stroke="#160B29" stroke-width="2"/>
+  <polygon points="980,10 1100,0 1095,35 975,45" fill="#FF4D15" stroke="#160B29" stroke-width="2"/>
+
+  <!-- Left Editorial Header -->
+  <g transform="translate(120, 100)">
+    <g transform="rotate(-2)">
+      <rect x="0" y="0" width="260" height="36" rx="6" fill="#FFFDF5" stroke="#160B29" stroke-width="3" filter="url(#bdStickerShadow)"/>
+      <text x="130" y="24" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="13" fill="#FF1381" text-anchor="middle" letter-spacing="2">
+        ★ ANNUAL COLLEGE CULTURAL FEST
+      </text>
+    </g>
+
+    <g transform="translate(0, 50) rotate(1)">
+      <rect x="0" y="0" width="380" height="66" rx="6" fill="#160B29" stroke="#FFFDF5" stroke-width="3" filter="url(#bdStickerShadow)"/>
+      <text x="190" y="48" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="48" fill="#FFFDF5" text-anchor="middle" letter-spacing="2">
+        CAMPUS WAVE
+      </text>
+    </g>
+
+    <g transform="translate(0, 130) rotate(-2)">
+      <rect x="0" y="0" width="280" height="56" rx="6" fill="#05D672" stroke="#160B29" stroke-width="3" filter="url(#bdStickerShadow)"/>
+      <text x="140" y="38" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="34" fill="#160B29" text-anchor="middle" letter-spacing="1">
+        FESTIVAL '27
+      </text>
+    </g>
+
+    <text x="0" y="225" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="20" fill="#160B29" letter-spacing="1">
+      PHOENIX LIVE ARENA · PUNE · JAN 20
+    </text>
+    <text x="0" y="255" font-family="'Inter', sans-serif" font-weight="600" font-size="15" fill="#160B29">
+      Inter-College Battle of the Bands · Street Theatre · Fusion Art
+    </text>
+  </g>
+
+  <!-- Right Side Cassette Tape & Scrapbook Collage Details -->
+  <g transform="translate(860, 310)">
+    <!-- Cassette -->
+    <rect x="-160" y="-90" width="320" height="190" rx="14" fill="#160B29" stroke="#FFB800" stroke-width="4" filter="url(#bdStickerShadow)"/>
+    <rect x="-140" y="-70" width="280" height="120" rx="8" fill="#FFFDF5"/>
+    <rect x="-130" y="-60" width="260" height="44" fill="#FF1381"/>
+    <text x="0" y="-32" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="14" fill="#FFFDF5" text-anchor="middle" letter-spacing="1">
+      SIDE A: CAMPUS ANTHEMS MIX
+    </text>
+    <rect x="-90" y="-5" width="180" height="44" rx="6" fill="#160B29"/>
+    <circle cx="-45" cy="17" r="16" fill="#FFFDF5" stroke="#FFB800" stroke-width="3"/>
+    <circle cx="45" cy="17" r="16" fill="#FFFDF5" stroke="#FFB800" stroke-width="3"/>
+
+    <!-- Megaphone -->
+    <g transform="translate(160, 20) rotate(15)">
+      <polygon points="0,0 70,-35 70,35" fill="#05D672" stroke="#160B29" stroke-width="3"/>
+      <ellipse cx="70" cy="0" rx="12" ry="35" fill="#FFB800" stroke="#160B29" stroke-width="3"/>
+    </g>
+
+    <!-- Starburst sticker -->
+    <g transform="translate(-180, 70) rotate(-15)">
+      <rect x="-45" y="-22" width="90" height="44" rx="8" fill="#FF4D15" stroke="#160B29" stroke-width="3"/>
+      <text x="0" y="6" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="14" fill="#FFFDF5" text-anchor="middle">
+        100% VIBE
+      </text>
+    </g>
+  </g>
+
+  <!-- Bottom Details Bar -->
+  <g transform="translate(120, 560)">
+    <rect x="0" y="0" width="960" height="56" rx="8" fill="#FFFDF5" stroke="#160B29" stroke-width="3" filter="url(#bdStickerShadow)"/>
+    <text x="480" y="24" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="15" fill="#160B29" text-anchor="middle" letter-spacing="1">
+      5 STAGES · 40 COLLEGES · FLEA MARKET · PASSES FROM ₹600
+    </text>
+    <text x="480" y="44" font-family="'Inter', sans-serif" font-weight="600" font-size="12" fill="#FF1381" text-anchor="middle" letter-spacing="1">
+      GATE ENTRY STRICTLY WITH VALID COLLEGE ID OR STUDENT PASS
+    </text>
+  </g>
+
+  <!-- Outer Frame -->
+  <rect x="20" y="20" width="1160" height="635" fill="none" stroke="#160B29" stroke-width="4"/>
+</svg>

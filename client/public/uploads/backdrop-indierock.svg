@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <pattern id="indieBdHalftone" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.8" fill="#160B29" opacity="0.12"/>
+    </pattern>
+    <linearGradient id="indieBdGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FAF4E6"/>
+      <stop offset="60%" stop-color="#F2E6C9"/>
+      <stop offset="100%" stop-color="#E5D3A8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Cream Paper Background -->
+  <rect width="1200" height="675" fill="url(#indieBdGrad)"/>
+  <rect width="1200" height="675" fill="url(#indieBdHalftone)"/>
+
+  <!-- Bold Angled Color Blocks -->
+  <polygon points="0,0 1200,0 1200,280 0,440" fill="#160B29"/>
+  <polygon points="0,440 1200,280 1200,340 0,500" fill="#05D672"/>
+  <polygon points="0,500 1200,340 1200,380 0,540" fill="#FF4D15"/>
+
+  <!-- Left Side Gig Title & Badges -->
+  <g transform="translate(80, 80)">
+    <rect x="0" y="0" width="220" height="34" rx="4" fill="#05D672"/>
+    <text x="110" y="23" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="13" fill="#160B29" text-anchor="middle" letter-spacing="2">
+      ★ ROOFTOP OPEN-AIR GIG
+    </text>
+    <text x="0" y="95" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="56" fill="#FFFDF5" letter-spacing="-1">
+      MIDNIGHT ECHOES
+    </text>
+    <text x="0" y="145" font-family="'Bricolage Grotesque', sans-serif" font-weight="800" font-size="34" fill="#FFB800" letter-spacing="1">
+      INDIE ROCK FESTIVAL 2026
+    </text>
+    <text x="0" y="185" font-family="'Bricolage Grotesque', sans-serif" font-weight="700" font-size="18" fill="#05D672" letter-spacing="3">
+      INDIRANAGAR LIVE ARENA · BENGALURU
+    </text>
+  </g>
+
+  <!-- Center Right: Massive Illustrated Guitar in Angle -->
+  <g transform="translate(820, 380) rotate(-24)">
+    <path d="M-90,90 C-120,40 -100,-40 -60,-80 C-40,-110 0,-110 40,-80 C100,-40 120,40 90,90 C70,120 -70,120 -90,90 Z" fill="#FF4D15" transform="translate(10, 10)"/>
+    <path d="M-90,90 C-120,40 -100,-40 -60,-80 C-40,-110 0,-110 40,-80 C100,-40 120,40 90,90 C70,120 -70,120 -90,90 Z" fill="#160B29" stroke="#FFB800" stroke-width="4"/>
+    <path d="M-60,70 C-80,30 -60,-30 -20,-60 C0,-60 20,-30 50,30 C40,70 -40,80 -60,70 Z" fill="#FFFDF5"/>
+    <!-- Pickups -->
+    <rect x="-30" y="-30" width="60" height="20" rx="4" fill="#160B29"/>
+    <rect x="-30" y="10" width="60" height="20" rx="4" fill="#160B29"/>
+    <!-- Long Guitar Neck -->
+    <rect x="-16" y="-480" width="32" height="380" fill="#FAF4E6" stroke="#160B29" stroke-width="3"/>
+    <!-- Frets -->
+    <g stroke="#160B29" stroke-width="2">
+      <line x1="-16" y1="-440" x2="16" y2="-440"/>
+      <line x1="-16" y1="-390" x2="16" y2="-390"/>
+      <line x1="-16" y1="-330" x2="16" y2="-330"/>
+      <line x1="-16" y1="-260" x2="16" y2="-260"/>
+      <line x1="-16" y1="-180" x2="16" y2="-180"/>
+    </g>
+    <!-- Headstock -->
+    <path d="M-20,-480 L-28,-560 C-28,-575 14,-575 22,-560 L20,-480 Z" fill="#160B29" stroke="#FFB800" stroke-width="3"/>
+  </g>
+
+  <!-- Amplifiers on Far Right -->
+  <g transform="translate(1020, 420)">
+    <rect x="0" y="0" width="130" height="180" rx="8" fill="#160B29" stroke="#05D672" stroke-width="3"/>
+    <circle cx="65" cy="55" r="36" fill="#2A1B3D" stroke="#FFB800" stroke-width="2"/>
+    <circle cx="65" cy="130" r="36" fill="#2A1B3D" stroke="#FFB800" stroke-width="2"/>
+    <circle cx="65" cy="55" r="14" fill="#FF4D15"/>
+    <circle cx="65" cy="130" r="14" fill="#FF4D15"/>
+  </g>
+
+  <!-- Border Frame -->
+  <rect x="20" y="20" width="1160" height="635" fill="none" stroke="#160B29" stroke-width="4"/>
+</svg>
